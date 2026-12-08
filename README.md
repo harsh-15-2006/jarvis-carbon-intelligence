@@ -147,7 +147,7 @@ running and no database.
 ## 6. Project Structure
 
 ```text
-KPR_Hackthon-
+jarvis-carbon-intelligence
 ├── README.md
 ├── .gitignore
 │
@@ -198,8 +198,8 @@ KPR_Hackthon-
 ### 7.1 Clone
 
 ```bash
-git clone https://github.com/harsh-15-2006/KPR_Hackthon-.git
-cd KPR_Hackthon-
+git clone https://github.com/harsh-15-2006/jarvis-carbon-intelligence.git
+cd jarvis-carbon-intelligence
 ```
 
 ### 7.2 Backend
